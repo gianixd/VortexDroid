@@ -14,7 +14,7 @@ ROOTFS_SHA="2a61930a4c2a8efe780a935f84df947640407594b8f9ec8bba960afb5bcd7d34"
 #   2. $VORTEX_APPIMAGE env var
 #   3. repo root / parent dir (local dev with the file at hand)
 #   4. this repo's GitHub releases (CI)
-VORTEX_SHA="1b51417661cb191ef7041b9ef590b17a5876e7564c60f0b006c69bd5175ccc8f"
+VORTEX_SHA="f5c80534d5ad04011d6918e589def21c4f11c7ef5c7e2d380cdaff4a5a884d7f"
 REPO_SLUG="${VORTEX_REPO:-BunnHack/VortexDroid}"
 
 TMP="$(mktemp -d)"
