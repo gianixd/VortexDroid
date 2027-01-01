@@ -5,6 +5,7 @@ ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 CPP="$ROOT/app/src/main/cpp"
 GLIBC_OUT="$ROOT/app/src/main/assets/glibc-x86_64"
 X86_OUT="$ROOT/app/src/main/assets/x86_64-libs"
+ASSETS="$ROOT/app/src/main/assets"
 
 mkdir -p "$GLIBC_OUT" "$X86_OUT"
 
